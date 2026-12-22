@@ -1,0 +1,6 @@
+{
+  "name": "WeCare Hospitals",
+  "description": "Modern healthcare platform for WeCare Hospitals featuring 12 medical departments, 36 specialists, and an online appointment booking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
